@@ -1,0 +1,44 @@
+{
+  "providerName": "Missing Person Live",
+  "lastUpdated": "2026-12-15T18:00:00Z",
+  "language": "en",
+  "series": [
+    {
+      "id": "mpl-season-1",
+      "title": "Missing Person Live",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "episodes": [
+            {
+              "id": "mpl-s01e01-elizabeth-green",
+              "title": "Episode 1: Elizabeth Green (Callao, Utah)",
+              "episodeNumber": 1,
+              "releaseDate": "2026-12-15",
+              "shortDescription": "An investigative look into the disappearance of Elizabeth Green in Callao, Utah (Juab County Case #24JC0335).",
+              "longDescription": "Host David Hooker examines open-source public records, satellite terrain mapping, and timeline leads surrounding the disappearance of Elizabeth Green near Callao, Utah (Juab County Sheriff's Office Case #24JC0335).",
+              "thumbnail": "https://missing-person-live.pages.dev/thumb-ep1.jpg",
+              "genres": ["documentary", "crime"],
+              "tags": ["missing persons", "true crime", "investigation"],
+              "rating": {
+                "rating": "TV-PG",
+                "ratingSource": "USA_PR"
+              },
+              "content": {
+                "dateAdded": "2026-12-15T18:00:00Z",
+                "duration": 1800,
+                "videos": [
+                  {
+                    "url": "https://REPLACE_WITH_YOUR_BUNNY_STREAM_PULL_ZONE.b-cdn.net/EPISODE_1_ID/playlist.m3u8",
+                    "quality": "FHD",
+                    "videoType": "HLS"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
