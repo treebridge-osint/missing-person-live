@@ -9,7 +9,8 @@
       "shortDescription": "Investigative true-crime docuseries examining unsolved missing persons cases through open-source intelligence, mapping, and public tips.",
       "longDescription": "Missing Person Live is an interactive, investigative true-crime documentary series hosted by David Hooker. Each episode breaks down real, unsolved missing persons cases using open-source intelligence, timeline reconstruction, terrain mapping, and second-screen QR tip portals so viewers can submit leads directly to law enforcement.",
       "releaseDate": "2026-10-01",
-      "thumbnail": "thumb-ep1.jpg"
+      "thumbnail": "https://github.com/treebridge-osint/missing-person-live/blob/a79565a2675a9939bf4aac7cacb7c1ced7a04ea8/thumb-ep1.jpg"
+      
       "genres": ["Documentary", "Special Interest", "True Crime"],
       "episodes": [
         {
