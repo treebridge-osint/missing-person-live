@@ -18,7 +18,7 @@
           "title": "Episode 1: Interactive Show 01",
           "shortDescription": "The premiere interactive broadcast exploring unresolved disappearances, community search protocols, and open-source tracing methods.",
           "longDescription": "In the series premiere, host David Hooker introduces the Missing Person Live interactive investigative format, examining initial missing persons case files, community resources, and how viewers can utilize open-source tools to assist family searches.",
-          "thumbnail":  "https://github.com/treebridge-osint/missing-person-live/blob/a79565a2675a9939bf4aac7cacb7c1ced7a04ea8/thumb-ep1.jpg"
+          "thumbnail":  "https://github.com/treebridge-osint/missing-person-live/thumb-ep1.jpg",
           "episodeNumber": 1,
           "seasonNumber": 1,
           "releaseDate": "2026-10-01",
@@ -27,7 +27,7 @@
             "duration": 1802,
             "videos": [
               {
-                "url": "https://vz-3940e0da-86e.b-cdn.net/cea4f39b-ba52-4e27-99f5-8d4a5ddef23d/playlist.m3u8"
+                "url": "https://vz-3940e0da-86e.b-cdn.net/cea4f39b-ba52-4e27-99f5-8d4a5ddef23d/playlist.m3u8",
                 "quality": "FHD",
                 "videoType": "HLS"
               }
@@ -39,7 +39,7 @@
           "title": "Episode 2: Missing Person Live Episode 2",
           "shortDescription": "Investigating ongoing missing persons cases with timeline analysis, mapping, and public data reconstruction.",
           "longDescription": "David Hooker continues investigating unresolved disappearances, reviewing geographic timelines, satellite topography, and analyzing critical public records to trace last known locations.",
-          "thumbnail": "https://github.com/treebridge-osint/missing-person-live/blob/a79565a2675a9939bf4aac7cacb7c1ced7a04ea8/thumb-ep1.jpg"
+          "thumbnail": "https://github.com/treebridge-osint/missing-person-live/thumb-ep1.jpg",
           "episodeNumber": 2,
           "seasonNumber": 1,
           "releaseDate": "2026-10-15",
@@ -48,7 +48,7 @@
             "duration": 1882,
             "videos": [
               {
-                "url": "https://vz-3940e0da-86e.b-cdn.net/d9bbc5a9-efed-4614-b0b6-18d873c78cba/playlist.m3u8"
+                "url": "https://vz-3940e0da-86e.b-cdn.net/d9bbc5a9-efed-4614-b0b6-18d873c78cba/playlist.m3u8",
                 "quality": "FHD",
                 "videoType": "HLS"
               }
@@ -60,7 +60,7 @@
           "title": "Episode 3: Missing Person Live Episode 3",
           "shortDescription": "Tracking disappearance patterns, satellite search areas, and vital community leads.",
           "longDescription": "Host David Hooker investigates critical missing persons reports, breaking down terrain maps, open-source records, and analyzing clues that can help bring resolution to families.",
-          "thumbnail": "https://github.com/treebridge-osint/missing-person-live/blob/a79565a2675a9939bf4aac7cacb7c1ced7a04ea8/thumb-ep1.jpg"
+          "thumbnail": "https://github.com/treebridge-osint/missing-person-live/thumb-ep1.jpg",
           "episodeNumber": 3,
           "seasonNumber": 1,
           "releaseDate": "2026-10-29",
@@ -69,7 +69,7 @@
             "duration": 1808,
             "videos": [
               {
-                "url": "https://vz-3940e0da-86e.b-cdn.net/330cbc46-ae97-4c1a-b095-eac521804b5c/playlist.m3u8"
+                "url": "https://vz-3940e0da-86e.b-cdn.net/330cbc46-ae97-4c1a-b095-eac521804b5c/playlist.m3u8",
                 "quality": "FHD",
                 "videoType": "HLS"
               }
@@ -81,7 +81,7 @@
           "title": "Episode 4: Missing Person Live Episode 4",
           "shortDescription": "Examining community search strategies and tracing timeline anomalies in unresolved cases.",
           "longDescription": "An in-depth investigative episode detailing unconfirmed sightings, timeline gaps, and remote search area mapping based on open-source intelligence and family reports.",
-          "thumbnail":  "https://github.com/treebridge-osint/missing-person-live/blob/a79565a2675a9939bf4aac7cacb7c1ced7a04ea8/thumb-ep1.jpg"
+          "thumbnail":  "https://github.com/treebridge-osint/missing-person-live/thumb-ep1.jpg",
           "episodeNumber": 4,
           "seasonNumber": 1,
           "releaseDate": "2026-11-12",
@@ -90,7 +90,7 @@
             "duration": 1395,
             "videos": [
               {
-                "url":  "https://vz-3940e0da-86e.b-cdn.net/6612632f-7193-41bf-9d0b-71f0fe1a2931/playlist.m3u8"
+                "url":  "https://vz-3940e0da-86e.b-cdn.net/6612632f-7193-41bf-9d0b-71f0fe1a2931/playlist.m3u8",
                 "quality": "FHD",
                 "videoType": "HLS"
               }
@@ -102,7 +102,7 @@
           "title": "Episode 5: The Disappearance of...",
           "shortDescription": "Reviewing critical missing person cases, regional search maps, and community timeline findings.",
           "longDescription": "David Hooker examines key missing person cases, exploring search grids, topographic routes, and timeline evidence while utilizing interactive QR portals for incoming tips.",
-          "thumbnail": "https://github.com/treebridge-osint/missing-person-live/blob/a79565a2675a9939bf4aac7cacb7c1ced7a04ea8/thumb-ep1.jpg"
+          "thumbnail": "https://github.com/treebridge-osint/missing-person-live/thumb-ep1.jpg",
           "episodeNumber": 5,
           "seasonNumber": 1,
           "releaseDate": "2026-11-20",
@@ -111,7 +111,7 @@
             "duration": 1381,
             "videos": [
               {
-                "url": "https://vz-3940e0da-86e.b-cdn.net/7a27930e-5a6a-45b5-9acf-859f536b2e1a/playlist.m3u8"
+                "url": "https://vz-3940e0da-86e.b-cdn.net/7a27930e-5a6a-45b5-9acf-859f536b2e1a/playlist.m3u8",
                 "quality": "FHD",
                 "videoType": "HLS"
               }
@@ -123,7 +123,7 @@
           "title": "Episode 6: The Vanishing at Callao — Elizabeth Green",
           "shortDescription": "Investigating the disappearance of Elizabeth Green in Callao, UT (Juab County Case #24JC0335).",
           "longDescription": "David Hooker conducts an extensive investigation into the disappearance of Elizabeth Green in remote Callao, Utah (Juab County Case #24JC0335). Utilizing open-source intelligence, satellite terrain mapping, geographic timelines, and interactive QR tip portals, this episode reconstructs her last known movements to generate leads.",
-          "thumbnail": "https://github.com/treebridge-osint/missing-person-live/blob/a79565a2675a9939bf4aac7cacb7c1ced7a04ea8/thumb-ep1.jpg"
+          "thumbnail": "https://github.com/treebridge-osint/missing-person-live/thumb-ep1.jpg",
           "episodeNumber": 6,
           "seasonNumber": 1,
           "releaseDate": "2026-12-10",
@@ -132,7 +132,7 @@
             "duration": 1321,
             "videos": [
               {
-                "url": "https://vz-3940e0da-86e.b-cdn.net/80e133e3-f631-41c5-85cc-e08fd5ff6f5c/playlist.m3u8"
+                "url": "https://vz-3940e0da-86e.b-cdn.net/80e133e3-f631-41c5-85cc-e08fd5ff6f5c/playlist.m3u8",
                 "quality": "FHD",
                 "videoType": "HLS"
               }
